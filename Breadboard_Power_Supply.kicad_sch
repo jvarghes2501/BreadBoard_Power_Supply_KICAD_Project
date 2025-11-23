@@ -1777,7 +1777,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 120.65 62.23 0)
+		(at 204.47 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1786,7 +1786,7 @@
 		(fields_autoplaced yes)
 		(uuid "0345b6be-7480-4e04-aead-5e5463aeb85b")
 		(property "Reference" "J5"
-			(at 123.19 62.2299 0)
+			(at 207.01 64.7699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1795,7 +1795,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 123.19 64.7699 0)
+			(at 207.01 67.3099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1804,7 +1804,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 62.23 0)
+			(at 204.47 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1813,7 +1813,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 120.65 62.23 0)
+			(at 204.47 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1822,7 +1822,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 120.65 62.23 0)
+			(at 204.47 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1847,7 +1847,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 198.12 76.2 0)
+		(at 128.27 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1856,7 +1856,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b524130-4609-46ab-9281-0d8386823daa")
 		(property "Reference" "C2"
-			(at 201.93 74.9299 0)
+			(at 132.08 36.8299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1864,8 +1864,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 201.93 77.4699 0)
+		(property "Value" "0.1u"
+			(at 132.08 39.3699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1874,7 +1874,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 199.0852 80.01 0)
+			(at 129.2352 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1883,7 +1883,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 198.12 76.2 0)
+			(at 128.27 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1892,7 +1892,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 198.12 76.2 0)
+			(at 128.27 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1916,8 +1916,78 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 205.74 133.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10bec88a-df5c-490a-b84f-541fcc8344f5")
+		(property "Reference" "J7"
+			(at 208.28 133.3499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 208.28 135.8899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 205.74 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 205.74 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "84db9547-4c29-458a-a797-e34d1c32ddd2")
+		)
+		(pin "1"
+			(uuid "16737a1b-c4e1-4e8b-aea8-650586960ed3")
+		)
+		(instances
+			(project "Breadboard_Power_Supply"
+				(path "/e7cd8a54-0a7c-4f4b-9fdb-e71926af188f"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Regulator_Linear:LM7805_TO220")
-		(at 154.94 116.84 0)
+		(at 106.68 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1926,7 +1996,7 @@
 		(fields_autoplaced yes)
 		(uuid "4be06eec-953a-4e72-840b-ae1ec8e7276c")
 		(property "Reference" "U1"
-			(at 154.94 110.49 0)
+			(at 106.68 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1934,7 +2004,7 @@
 			)
 		)
 		(property "Value" "LM7805_TO220"
-			(at 154.94 113.03 0)
+			(at 106.68 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1942,7 +2012,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 154.94 111.125 0)
+			(at 106.68 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1952,7 +2022,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.cn/PowerSolutions/document/MC7800-D.PDF"
-			(at 154.94 118.11 0)
+			(at 106.68 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1961,7 +2031,7 @@
 			)
 		)
 		(property "Description" "Positive 1A 35V Linear Regulator, Fixed Output 5V, TO-220"
-			(at 154.94 116.84 0)
+			(at 106.68 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1989,7 +2059,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 200.66 105.41 90)
+		(at 86.36 105.41 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1998,23 +2068,25 @@
 		(fields_autoplaced yes)
 		(uuid "53b78810-187f-40c0-ac7a-4b1af6416b31")
 		(property "Reference" "R2"
-			(at 200.66 99.06 90)
+			(at 88.9 104.1399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 200.66 101.6 90)
+		(property "Value" "330"
+			(at 88.9 106.6799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 107.188 90)
+			(at 88.138 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2023,7 +2095,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 200.66 105.41 0)
+			(at 86.36 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2032,7 +2104,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 200.66 105.41 0)
+			(at 86.36 105.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2057,7 +2129,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 209.55 76.2 0)
+		(at 100.33 97.79 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2066,7 +2138,7 @@
 		(fields_autoplaced yes)
 		(uuid "5ef81257-b4a8-4865-81a5-d5a13ce40970")
 		(property "Reference" "C3"
-			(at 213.36 74.9299 0)
+			(at 104.14 96.5199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2074,8 +2146,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 213.36 77.4699 0)
+		(property "Value" "1u"
+			(at 104.14 99.0599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2084,7 +2156,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 210.5152 80.01 0)
+			(at 101.2952 101.6 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2093,7 +2165,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 209.55 76.2 0)
+			(at 100.33 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2102,7 +2174,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 209.55 76.2 0)
+			(at 100.33 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2127,7 +2199,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 163.83 100.33 0)
+		(at 204.47 44.45 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2136,23 +2208,25 @@
 		(fields_autoplaced yes)
 		(uuid "85f07b21-541f-4cb6-afea-512e6f5ffded")
 		(property "Reference" "J4"
-			(at 164.465 92.71 0)
+			(at 205.74 43.1799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 164.465 95.25 0)
+			(at 205.74 45.7199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 100.33 0)
+			(at 204.47 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2161,7 +2235,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 163.83 100.33 0)
+			(at 204.47 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2170,7 +2244,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 163.83 100.33 0)
+			(at 204.47 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2198,7 +2272,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 186.69 76.2 0)
+		(at 85.09 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2207,7 +2281,7 @@
 		(fields_autoplaced yes)
 		(uuid "863a97bc-112b-4608-a11e-b3a8a79ec39d")
 		(property "Reference" "C1"
-			(at 190.5 74.9299 0)
+			(at 88.9 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2215,8 +2289,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 190.5 77.4699 0)
+		(property "Value" "10u"
+			(at 88.9 40.6399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2225,7 +2299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.6552 80.01 0)
+			(at 86.0552 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2234,7 +2308,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 186.69 76.2 0)
+			(at 85.09 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2243,7 +2317,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 186.69 76.2 0)
+			(at 85.09 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2268,7 +2342,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 186.69 105.41 90)
+		(at 33.02 110.49 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2277,23 +2351,25 @@
 		(fields_autoplaced yes)
 		(uuid "928f6797-b181-42b8-9a57-e4a4ad4bce7b")
 		(property "Reference" "R1"
-			(at 186.69 99.06 90)
+			(at 35.56 109.2199 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 186.69 101.6 90)
+		(property "Value" "330"
+			(at 35.56 111.7599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 107.188 90)
+			(at 34.798 110.49 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2302,7 +2378,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 186.69 105.41 0)
+			(at 33.02 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2311,7 +2387,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 186.69 105.41 0)
+			(at 33.02 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2336,7 +2412,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Barrel_Jack_Switch")
-		(at 99.06 63.5 0)
+		(at 36.83 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2345,7 +2421,7 @@
 		(fields_autoplaced yes)
 		(uuid "99e395ec-7781-4ae1-b4ea-c7ee0d1dc2cc")
 		(property "Reference" "J6"
-			(at 99.06 54.61 0)
+			(at 36.83 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2353,7 +2429,7 @@
 			)
 		)
 		(property "Value" "Barrel_Jack_Switch"
-			(at 99.06 57.15 0)
+			(at 36.83 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2361,7 +2437,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 64.516 0)
+			(at 38.1 40.386 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2370,7 +2446,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 100.33 64.516 0)
+			(at 38.1 40.386 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2379,7 +2455,7 @@
 			)
 		)
 		(property "Description" "DC Barrel Jack with an internal switch"
-			(at 99.06 63.5 0)
+			(at 36.83 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2407,7 +2483,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 213.36 105.41 90)
+		(at 86.36 121.92 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2416,23 +2492,25 @@
 		(fields_autoplaced yes)
 		(uuid "b29b73cc-aab9-48ce-ab33-f269c2920db4")
 		(property "Reference" "R3"
-			(at 213.36 99.06 90)
+			(at 88.9 120.6499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "R"
-			(at 213.36 101.6 90)
+		(property "Value" "560"
+			(at 88.9 123.1899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 107.188 90)
+			(at 88.138 121.92 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2441,7 +2519,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 213.36 105.41 0)
+			(at 86.36 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2450,7 +2528,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 213.36 105.41 0)
+			(at 86.36 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2475,7 +2553,7 @@
 	)
 	(symbol
 		(lib_id "dk_Slide-Switches:EG1218")
-		(at 120.65 85.09 0)
+		(at 64.77 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2484,7 +2562,7 @@
 		(fields_autoplaced yes)
 		(uuid "b8045e8b-4315-42a8-a468-10a3e71f1691")
 		(property "Reference" "S1"
-			(at 120.8532 77.47 0)
+			(at 64.9732 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2492,7 +2570,7 @@
 			)
 		)
 		(property "Value" "EG1218"
-			(at 120.8532 80.01 0)
+			(at 64.9732 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2500,7 +2578,7 @@
 			)
 		)
 		(property "Footprint" "digikey-footprints:Switch_Slide_11.6x4mm_EG1218"
-			(at 125.73 80.01 0)
+			(at 69.85 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2510,7 +2588,7 @@
 			)
 		)
 		(property "Datasheet" "http://spec_sheets.e-switch.com/specs/P040040.pdf"
-			(at 125.73 77.47 0)
+			(at 69.85 31.75 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2520,7 +2598,7 @@
 			)
 		)
 		(property "Description" "SWITCH SLIDE SPDT 200MA 30V"
-			(at 120.65 85.09 0)
+			(at 64.77 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2529,7 +2607,7 @@
 			)
 		)
 		(property "Digi-Key_PN" "EG1903-ND"
-			(at 125.73 74.93 0)
+			(at 69.85 29.21 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2539,7 +2617,7 @@
 			)
 		)
 		(property "MPN" "EG1218"
-			(at 125.73 72.39 0)
+			(at 69.85 26.67 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2549,7 +2627,7 @@
 			)
 		)
 		(property "Category" "Switches"
-			(at 125.73 69.85 0)
+			(at 69.85 24.13 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2559,7 +2637,7 @@
 			)
 		)
 		(property "Family" "Slide Switches"
-			(at 125.73 67.31 0)
+			(at 69.85 21.59 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2569,7 +2647,7 @@
 			)
 		)
 		(property "DK_Datasheet_Link" "http://spec_sheets.e-switch.com/specs/P040040.pdf"
-			(at 125.73 64.77 0)
+			(at 69.85 19.05 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2579,7 +2657,7 @@
 			)
 		)
 		(property "DK_Detail_Page" "/product-detail/en/e-switch/EG1218/EG1903-ND/101726"
-			(at 125.73 62.23 0)
+			(at 69.85 16.51 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2589,7 +2667,7 @@
 			)
 		)
 		(property "Description_1" "SWITCH SLIDE SPDT 200MA 30V"
-			(at 125.73 59.69 0)
+			(at 69.85 13.97 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2599,7 +2677,7 @@
 			)
 		)
 		(property "Manufacturer" "E-Switch"
-			(at 125.73 57.15 0)
+			(at 69.85 11.43 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2609,7 +2687,7 @@
 			)
 		)
 		(property "Status" "Active"
-			(at 125.73 54.61 0)
+			(at 69.85 8.89 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -2638,7 +2716,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 146.05 82.55 0)
+		(at 205.74 127 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2647,23 +2725,25 @@
 		(fields_autoplaced yes)
 		(uuid "c45661b4-3c71-421d-a479-7151ca219254")
 		(property "Reference" "J1"
-			(at 146.685 77.47 0)
+			(at 207.01 124.4599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 146.685 80.01 0)
+			(at 207.01 126.9999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 82.55 0)
+			(at 205.74 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2672,7 +2752,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 146.05 82.55 0)
+			(at 205.74 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2681,7 +2761,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 146.05 82.55 0)
+			(at 205.74 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2706,7 +2786,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:LM317_TO-220")
-		(at 177.8 116.84 0)
+		(at 55.88 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2715,7 +2795,7 @@
 		(fields_autoplaced yes)
 		(uuid "cea49efa-c77b-44d5-8aa6-0e9b2dc38089")
 		(property "Reference" "U2"
-			(at 177.8 110.49 0)
+			(at 55.88 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2723,7 +2803,7 @@
 			)
 		)
 		(property "Value" "LM317_TO-220"
-			(at 177.8 113.03 0)
+			(at 55.88 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2731,7 +2811,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 177.8 110.49 0)
+			(at 55.88 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2741,7 +2821,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm317.pdf"
-			(at 177.8 116.84 0)
+			(at 55.88 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2750,7 +2830,7 @@
 			)
 		)
 		(property "Description" "1.5A 35V Adjustable Linear Regulator, TO-220"
-			(at 177.8 116.84 0)
+			(at 55.88 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2778,7 +2858,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 146.05 101.6 0)
+		(at 205.74 115.57 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2787,23 +2867,25 @@
 		(fields_autoplaced yes)
 		(uuid "d313b7e7-9416-41d5-bf75-1be247398d94")
 		(property "Reference" "J3"
-			(at 146.685 93.98 0)
+			(at 207.01 114.2999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
-			(at 146.685 96.52 0)
+			(at 207.01 116.8399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 101.6 0)
+			(at 205.74 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2812,7 +2894,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 146.05 101.6 0)
+			(at 205.74 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2821,7 +2903,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 146.05 101.6 0)
+			(at 205.74 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2849,7 +2931,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 165.1 82.55 0)
+		(at 204.47 57.15 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2858,23 +2940,25 @@
 		(fields_autoplaced yes)
 		(uuid "e8b11b13-c81b-4a1d-ac31-936736ff5f2d")
 		(property "Reference" "J2"
-			(at 165.735 77.47 0)
+			(at 205.74 54.6099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 165.735 80.01 0)
+			(at 205.74 57.1499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 165.1 82.55 0)
+			(at 204.47 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2883,7 +2967,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 165.1 82.55 0)
+			(at 204.47 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2892,7 +2976,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 165.1 82.55 0)
+			(at 204.47 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2917,7 +3001,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 186.69 90.17 0)
+		(at 55.88 138.43 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2926,7 +3010,7 @@
 		(fields_autoplaced yes)
 		(uuid "f2a207df-0dfe-4e6e-8710-5b7d95db3596")
 		(property "Reference" "D1"
-			(at 185.1025 83.82 0)
+			(at 57.4675 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2934,7 +3018,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 185.1025 86.36 0)
+			(at 57.4675 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2942,7 +3026,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.69 90.17 0)
+			(at 55.88 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2951,7 +3035,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 186.69 90.17 0)
+			(at 55.88 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2960,7 +3044,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 186.69 90.17 0)
+			(at 55.88 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2969,7 +3053,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 186.69 90.17 0)
+			(at 55.88 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
